@@ -1,0 +1,10 @@
+Welcome to the my-demo-samples wiki!
+
+- row-item UI design. Thumb-like button on the right side.
+- rest of UI design (basic recyclerview)
+- setting adapter and listeners
+  -- item-click listeners
+  -- scroll listeners for swipe to refresh and pagination
+- fetching data in background from remote server and parsing it. You can show some progress-dialog till response comes.
+- loading data to recyclerview
+- 
